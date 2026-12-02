@@ -108,6 +108,8 @@ Isto é um **mapa** para não esquecer nada, não uma trilha obrigatória. A ord
 
 ### 21. Criaturas e NPCs
 - Geração por partes, comportamento (passivo, hostil, presa), escaneamento e alimentação, voz por variação de altura.
+- Além das espécies geradas, **criaturas especiais feitas à mão** (vermes gigantes, ninhos, megafauna, criaturas inspiradas em mitos), com novas a cada versão. Regra: inspiração mitológica, mas crível; nenhum poder sem explicação biológica.
+- Inimigos ganham profundidade com mecânicas de outros jogos (por exemplo, ninhos fechados com explosivo, estilo Helldivers). Pergunte ao usuário quais referências de combate ele gosta.
 
 ### 22. Construção
 - Peças, grade, limites (peças por base), regras de área e permissões.
