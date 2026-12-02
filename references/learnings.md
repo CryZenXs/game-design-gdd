@@ -32,4 +32,5 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 Ver `ui-hud.md`; as regras de lá vieram todas de correções reais do usuário.
 
 ## Ferramentas e técnica
+- **Pipeline de arte preferido pelo usuário: Blender** para modelos, texturas e animações (o Roblox Studio só para conferir). A IA usa scripts `bpy` com o Blender em segundo plano e confere os renders antes de entregar. Padrão de qualidade alto: tudo deve parecer feito à mão e pensado, mesmo quando feito por IA. Origem: jogo 1.
 - **Mockups em SVG:** não use `transform: skewX` para inclinar painéis, porque ele desloca o conteúdo em relação à origem. Use `polygon` com coordenadas exatas. Origem: jogo 1 (painéis da cabine fora das caixas).
