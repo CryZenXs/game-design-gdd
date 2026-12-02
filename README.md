@@ -28,3 +28,6 @@ references/sections.md      o mapa das áreas de um GDD
 references/ui-hud.md        regras para mockups de UI e HUD
 references/gdd-template.md  estrutura sugerida do GDD.md
 ```
+
+## Licença
+[MIT](LICENSE): use, modifique e redistribua à vontade, mantendo o aviso de copyright.
