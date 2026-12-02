@@ -16,7 +16,8 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 - **Interações com alvo funcionam como interruptor:** clicar trava, clicar de novo destrava, clicar em outro troca, clicar no vazio não faz nada. Origem: jogo 1.
 
 ## Monetização
-- **Os jogos são gratuitos (free-to-play): pense em monetização em cada sistema, não só no fim.** Ao desenhar um sistema, já diga onde ele vende: conveniência (passes), consumíveis (Developer Products), cosméticos, expansões. Por quê: o usuário corrigiu uma proposta tímida demais; sem venda do jogo, as microtransações são a receita. Respeite as regras do Roblox (divulgar odds, `PolicyService`, textos sem pressão) e deixe um caminho grátis quando o item afeta a jogabilidade. Origem: jogo 1.
+- **Os jogos são gratuitos (free-to-play): pense em monetização em cada sistema, não só no fim.** Ao desenhar um sistema, já diga onde ele vende: conveniência (passes), consumíveis (Developer Products), cosméticos, expansões. Por quê: o usuário corrigiu uma proposta tímida demais; sem venda do jogo, as microtransações são a receita. Respeite as regras do Roblox (divulgar odds, `PolicyService`, textos sem pressão). Origem: jogo 1.
+- **"Pagar para vencer" só pesa onde há competição entre jogadores** (PvP, rankings, corridas de "primeiro a descobrir", disputa de território). Num jogo sem PvP, vender progresso é aceitável. O cuidado que sobra é de **ritmo**: não deixar o jogador comprar o fim do jogo e perder o motivo de jogar. Aponte só os pontos competitivos que existirem. Por quê: o usuário corrigiu um excesso de cautela com "pay to win" num jogo PvE. Origem: jogo 1.
 - **Restrições de jogabilidade viram produto de conveniência.** Exemplo: a transferência só perto da nave virou um passe de "transferência remota". Ao escolher a opção mais restritiva, aponte a versão paga. Origem: jogo 1.
 
 ## UI e HUD
