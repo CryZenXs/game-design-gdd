@@ -13,6 +13,7 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 - **Construções persistentes num mundo procedural precisam ser imunes ao gerador** (área salva com altura e água próprias), senão uma atualização enterra ou afoga as bases. Origem: jogo 1.
 - **Nunca apague o progresso do jogador por inatividade:** esconda, reserve e, no limite, empacote e devolva ao dono. Origem: jogo 1.
 - **Controles no PC podem copiar a referência exatamente; no celular, adapte.** Pesquise as teclas reais em vez de inventar. Origem: jogo 1.
+- **Conteúdo procedural precisa de coerência, não de sorteio livre.** Fauna, flora e estruturas de um mesmo lugar compartilham um tema ("genoma" do planeta, abundância → papéis por habitat → espécies), com combinações curadas por artista e uma ferramenta de revisão em lote. Por quê: o usuário rejeitou animais aleatórios ("fica estranho") e pediu que essa parte fosse muito bem feita. Origem: jogo 1.
 - **Interações com alvo funcionam como interruptor:** clicar trava, clicar de novo destrava, clicar em outro troca, clicar no vazio não faz nada. Origem: jogo 1.
 
 ## Monetização
