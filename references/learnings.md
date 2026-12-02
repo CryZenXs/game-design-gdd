@@ -15,6 +15,10 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 - **Controles no PC podem copiar a referência exatamente; no celular, adapte.** Pesquise as teclas reais em vez de inventar. Origem: jogo 1.
 - **Interações com alvo funcionam como interruptor:** clicar trava, clicar de novo destrava, clicar em outro troca, clicar no vazio não faz nada. Origem: jogo 1.
 
+## Monetização
+- **Os jogos são gratuitos (free-to-play): pense em monetização em cada sistema, não só no fim.** Ao desenhar um sistema, já diga onde ele vende: conveniência (passes), consumíveis (Developer Products), cosméticos, expansões. Por quê: o usuário corrigiu uma proposta tímida demais; sem venda do jogo, as microtransações são a receita. Respeite as regras do Roblox (divulgar odds, `PolicyService`, textos sem pressão) e deixe um caminho grátis quando o item afeta a jogabilidade. Origem: jogo 1.
+- **Restrições de jogabilidade viram produto de conveniência.** Exemplo: a transferência só perto da nave virou um passe de "transferência remota". Ao escolher a opção mais restritiva, aponte a versão paga. Origem: jogo 1.
+
 ## UI e HUD
 Ver `ui-hud.md`; as regras de lá vieram todas de correções reais do usuário.
 
