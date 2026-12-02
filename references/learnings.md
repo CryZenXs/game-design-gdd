@@ -3,6 +3,7 @@
 Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a origem. Adicione novas no fim da seção certa, edite as que mudarem e apague as que deixarem de valer.
 
 ## Processo
+- **Pesquise a referência ANTES de propor cada sistema,** não depois de o usuário pedir. Por quê: o usuário pediu "pesquise, não faça só de cabeça" ao ver uma proposta de flora feita de memória. Faça uma pesquisa rápida (wiki do jogo, notas de atualização) e cite as fontes na resposta. Origem: jogo 1.
 - **Uma decisão importante por resposta, com recomendação.** Por quê: perguntas múltiplas geraram respostas parciais; o usuário responde bem a escolhas fechadas (A/B/C). Origem: jogo 1 (exploração espacial), 2026-12.
 - **Quando o usuário diz "inspirado X% no jogo Y", siga a referência e adapte só o necessário à plataforma.** Por quê: ele considera o core loop da referência já comprovado e não quer reinventar. Origem: jogo 1.
 - **Avisos jurídicos mínimos.** O usuário rejeitou cautela excessiva com termos comuns (nomes de elementos químicos) e com "parecer" o jogo de referência. Avise só diante de cópia direta de nome, arte ou designs específicos. Origem: jogo 1.
