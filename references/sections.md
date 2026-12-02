@@ -110,6 +110,8 @@ Isto é um **mapa** para não esquecer nada, não uma trilha obrigatória. A ord
 
 ### 22. Construção
 - Peças, grade, limites (peças por base), regras de área e permissões.
+- Criatividade antes de rigidez: o jogador deve poder construir em lugares naturais interessantes (topo de arco, penhasco, entrada de caverna, sobre a água), com peças sem suporte, grade local e área em volume. Não aplaine o terreno para proteger a base; preserve-o.
+- No Roblox, blocos básicos coloríveis (cubo, cunha, cilindro) dão muita criatividade com pouco custo de arte.
 
 ### 23. Descoberta e nomeação
 - Quem descobre primeiro dá o nome para todos. **O filtro de texto do Roblox (`TextService`) é obrigatório** em todo nome que um jogador digita.
