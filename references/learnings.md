@@ -12,6 +12,8 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 
 - **Personagens com quem o jogador conversa devem ser humanoides** (com proporções, pele e detalhes alienígenas), para não ficarem estranhos demais. No Roblox, isso também permite reaproveitar rigs R15, animações e roupas. Origem: jogo 1.
 
+- **Pergunte cedo quem vai produzir o jogo** (sozinho com IA, equipe pequena, equipe grande) e dimensione o MVP de acordo. Por quê: só no fechamento descobrimos que era um dev solo com IA, e o MVP desenhado era grande demais; foi preciso reorganizar em lançamento por fases. Faça essa pergunta na abertura, junto com plataforma e público. Origem: jogo 1.
+
 ## Sistemas
 - **Construções persistentes num mundo procedural precisam ser imunes ao gerador**, senão uma atualização enterra ou afoga as bases. **Não aplaine o terreno para isso:** preserve o terreno natural da área (fixe a versão do gerador usada na região, ou salve um retrato dos voxels), porque arcos, penhascos e cavernas são justamente os lugares que os jogadores escolhem. Origem: jogo 1 (a primeira proposta aplainava e foi revista).
 - **Construção criativa (padrão NMS):** sem física estrutural (as peças podem flutuar ou ficar presas no teto de um arco), grade local ancorada na primeira peça em vez de uma grade do mundo, várias "ilhas" de grade por base, área em volume (inclui altura) e variedade de peças. Por quê: o usuário mostrou bases criativas do NMS como requisito. Origem: jogo 1.

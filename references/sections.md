@@ -15,7 +15,7 @@ Isto é um **mapa** para não esquecer nada, não uma trilha obrigatória. A ord
 ## A. Fundação
 
 ### 1. Ideia, referência e limite da inspiração
-- Decidir: a ideia em uma frase, o jogo de referência, o quanto copiar ("95% do core loop"), a plataforma e o público (faixa etária, celular ou PC).
+- Decidir: a ideia em uma frase, o jogo de referência, o quanto copiar ("95% do core loop"), a plataforma, o público (faixa etária, celular ou PC), **o tom** (casual ou sério, porque afeta o nome e a arte) e **quem vai produzir** (sozinho com IA, equipe pequena ou grande, porque define o tamanho do MVP).
 - Armadilha: copiar nome, arte ou designs reconhecíveis. Sistemas podem ser copiados; a expressão (nome, arte, texto), não.
 
 ### 2. Nome
