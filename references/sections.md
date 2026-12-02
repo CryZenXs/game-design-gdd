@@ -39,6 +39,7 @@ Isto é um **mapa** para não esquecer nada, não uma trilha obrigatória. A ord
 
 ### 6. Narrativa, se houver
 - A estrutura pode seguir a referência; personagens, texto e revelação são nossos.
+- Uma boa história **explica o próprio jogo**: por que o jogador começa como começa, quem são os inimigos, por que há outros jogadores e o que o verbo principal (reivindicar, construir...) significa. Proponha 4 ou 5 premissas com a virada e o encaixe nas mecânicas de cada uma; o usuário rejeitou uma premissa abstrata e escolheu a que amarrava tudo.
 
 ## B. Mundo e tecnologia base
 
