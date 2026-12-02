@@ -9,6 +9,8 @@ Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a orig
 - **Para nomes de jogo no Roblox, ofereça a opção "chiclete"** (verbo + a + coisa, como Grow a Garden). O usuário escolheu por ser fácil de lembrar e entender. Origem: jogo 1.
 - **Os prazos e regras de sistemas persistentes são do usuário.** Ele ajustou os prazos de inatividade mais de uma vez (6 → 14 dias; liberação só sob demanda). Proponha um valor, mas espere ajuste e registre o final. Origem: jogo 1.
 
+- **Personagens com quem o jogador conversa devem ser humanoides** (com proporções, pele e detalhes alienígenas), para não ficarem estranhos demais. No Roblox, isso também permite reaproveitar rigs R15, animações e roupas. Origem: jogo 1.
+
 ## Sistemas
 - **Construções persistentes num mundo procedural precisam ser imunes ao gerador**, senão uma atualização enterra ou afoga as bases. **Não aplaine o terreno para isso:** preserve o terreno natural da área (fixe a versão do gerador usada na região, ou salve um retrato dos voxels), porque arcos, penhascos e cavernas são justamente os lugares que os jogadores escolhem. Origem: jogo 1 (a primeira proposta aplainava e foi revista).
 - **Construção criativa (padrão NMS):** sem física estrutural (as peças podem flutuar ou ficar presas no teto de um arco), grade local ancorada na primeira peça em vez de uma grade do mundo, várias "ilhas" de grade por base, área em volume (inclui altura) e variedade de peças. Por quê: o usuário mostrou bases criativas do NMS como requisito. Origem: jogo 1.
