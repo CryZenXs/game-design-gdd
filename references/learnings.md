@@ -1,0 +1,22 @@
+# Aprendizados acumulados
+
+Lições que valem para qualquer jogo. Cada uma traz a regra, o porquê e a origem. Adicione novas no fim da seção certa, edite as que mudarem e apague as que deixarem de valer.
+
+## Processo
+- **Uma decisão importante por resposta, com recomendação.** Por quê: perguntas múltiplas geraram respostas parciais; o usuário responde bem a escolhas fechadas (A/B/C). Origem: jogo 1 (exploração espacial), 2026-12.
+- **Quando o usuário diz "inspirado X% no jogo Y", siga a referência e adapte só o necessário à plataforma.** Por quê: ele considera o core loop da referência já comprovado e não quer reinventar. Origem: jogo 1.
+- **Avisos jurídicos mínimos.** O usuário rejeitou cautela excessiva com termos comuns (nomes de elementos químicos) e com "parecer" o jogo de referência. Avise só diante de cópia direta de nome, arte ou designs específicos. Origem: jogo 1.
+- **Para nomes de jogo no Roblox, ofereça a opção "chiclete"** (verbo + a + coisa, como Grow a Garden). O usuário escolheu por ser fácil de lembrar e entender. Origem: jogo 1.
+- **Os prazos e regras de sistemas persistentes são do usuário.** Ele ajustou os prazos de inatividade mais de uma vez (6 → 14 dias; liberação só sob demanda). Proponha um valor, mas espere ajuste e registre o final. Origem: jogo 1.
+
+## Sistemas
+- **Construções persistentes num mundo procedural precisam ser imunes ao gerador** (área salva com altura e água próprias), senão uma atualização enterra ou afoga as bases. Origem: jogo 1.
+- **Nunca apague o progresso do jogador por inatividade:** esconda, reserve e, no limite, empacote e devolva ao dono. Origem: jogo 1.
+- **Controles no PC podem copiar a referência exatamente; no celular, adapte.** Pesquise as teclas reais em vez de inventar. Origem: jogo 1.
+- **Interações com alvo funcionam como interruptor:** clicar trava, clicar de novo destrava, clicar em outro troca, clicar no vazio não faz nada. Origem: jogo 1.
+
+## UI e HUD
+Ver `ui-hud.md`; as regras de lá vieram todas de correções reais do usuário.
+
+## Ferramentas e técnica
+- **Mockups em SVG:** não use `transform: skewX` para inclinar painéis, porque ele desloca o conteúdo em relação à origem. Use `polygon` com coordenadas exatas. Origem: jogo 1 (painéis da cabine fora das caixas).
